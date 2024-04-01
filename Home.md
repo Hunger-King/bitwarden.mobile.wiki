@@ -1,1 +1,1 @@
-Welcome to the bitwarden.mobile wiki!
+* [Setup](https://github.com/Hunger-King/bitwarden.mobile/wiki/Setup)
