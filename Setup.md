@@ -76,77 +76,84 @@ docker compose up –build
 ## 建立翻譯設定檔
 
 ### 來源
-<b style="font-weight:normal;" id="docs-internal-guid-5bba47d1-7fff-bf53-051d-0099035c0311"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:decimal;font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;" aria-level="1"></li></ol><div dir="ltr" style="margin-left:0pt;" align="left">
+
+<b style="font-weight:normal;" id="docs-internal-guid-212e1ab0-7fff-f39f-79c6-78ab143a9746"><div dir="ltr" style="margin-left:0pt;" align="left">
 來源 | https://github.com/bitwarden/mobile
 -- | --
 分支(branch) | master
-版本 | 2023.12.0
 提交(commit) | 827fbbc9ce67cab0660e5d28d401ab7f75296c29
-提交日期 | 2023/12/05
-同步日期 | 2023/12/06
-
+版本 | 2023.12.0
+日期 | 2023/12/05
 </div></b>
 
-<b style="font-weight:normal;" id="docs-internal-guid-7be6e60c-7fff-5e91-a6cb-9c63c39f2ebd"><div dir="ltr" style="margin-left:0pt;" align="left">
-組建名稱 | mobile-app
+### Weblate 元件
+
+<b style="font-weight:normal;" id="docs-internal-guid-13b6df45-7fff-69ef-0d3b-f58ce8edced2"><div dir="ltr" style="margin-left:0pt;" align="left">
+組件名稱 | mobile-app
 -- | --
-版本控制系統 | Git
-來源碼儲存庫 | git@dev.steps.tw:ru8tp6/bitwarden.mobile.git
-儲存庫分支 | i18n-app
-翻譯檔案格式 | .NET 資源檔
-翻譯檔案遮罩 | src/App/Resources/AppResources.*.resx
-儲存庫推送URL | git@dev.steps.tw:ru8tp6/bitwarden.mobile.git
-推送分支 | i18n-app
-單語的基底語言檔 | src/App/Resources/AppResources.resx
-新翻譯的模板 |  
+檔案格式 | .NET 資源檔
+檔案遮罩 | src/App/Resources/AppResources.*.resx
+單語言的基底語言檔 | src/App/Resources/AppResources.resx
 語言篩選 | ^(zh-Hant)$
-
 </div></b>
 
-<b style="font-weight:normal;" id="docs-internal-guid-75d6f88f-7fff-7205-c15e-69c34cb0036a"><div dir="ltr" style="margin-left:0pt;" align="left">
-組建名稱 | mobile-apple
+<b style="font-weight:normal;" id="docs-internal-guid-3250196d-7fff-868a-df98-be5159dc75e7"><div dir="ltr" style="margin-left:0pt;" align="left">
+組件名稱 | mobile-apple
 -- | --
-版本控制系統 | Git
-來源碼儲存庫 | git@dev.steps.tw:ru8tp6/bitwarden.mobile.git
-儲存庫分支 | i18n-apple
-翻譯檔案格式 | .NET 資源檔
-翻譯檔案遮罩 | store/apple/*/copy.resx
-儲存庫推送URL | git@dev.steps.tw:ru8tp6/bitwarden.mobile.git
-推送分支 | i18n-apple
-單語的基底語言檔 | store/apple/en/copy.resx
-新翻譯的模板 |  
-語言篩選 | ^(en\|zh-Hant)$
-
+檔案格式 | .NET 資源檔
+檔案遮罩 | store/apple/*/copy.resx
+單語言的基底語言檔 | store/apple/en/copy.resx
+語言篩選 | ^(zh-Hant)$
 </div></b>
 
-<b style="font-weight:normal;" id="docs-internal-guid-5208d4c1-7fff-9384-bd41-8b69658db0d3"><div dir="ltr" style="margin-left:0pt;" align="left">
-組建名稱 | mobile-google
+<b style="font-weight:normal;" id="docs-internal-guid-d538ff86-7fff-a13a-76bd-dd7f955b745a"><div dir="ltr" style="margin-left:0pt;" align="left">
+組件名稱 | mobile-google
 -- | --
-版本控制系統 | Git
-來源碼儲存庫 | git@dev.steps.tw:ru8tp6/bitwarden.mobile.git
-儲存庫分支 | i18n-google
-翻譯檔案格式 | .NET 資源檔
-翻譯檔案遮罩 | store/google/*/copy.resx
-儲存庫推送URL | git@dev.steps.tw:ru8tp6/bitwarden.mobile.git
-推送分支 | i18n-google
-單語的基底語言檔 | store/google/en/copy.resx
-新翻譯的模板 |  
-語言篩選 | ^(en\|zh-Hant)$
-
+檔案格式 | .NET 資源檔
+檔案遮罩 | store/google/*/copy.resx
+單語言的基底語言檔 | store/google/en/copy.resx
+語言篩選 | ^(zh-Hant)$
 </div></b>
 
-<b style="font-weight:normal;" id="docs-internal-guid-ecc64bdb-7fff-b268-24b1-11d9781403e0"><div dir="ltr" style="margin-left:0pt;" align="left">
-組建名稱 | mobile-watchos
+<b style="font-weight:normal;" id="docs-internal-guid-1d9b5e37-7fff-c29a-f75a-cb861a5c63a1"><div dir="ltr" style="margin-left:0pt;" align="left">
+組件名稱 | mobile-watchos
 -- | --
-版本控制系統 | Git
-來源碼儲存庫 | git@dev.steps.tw:ru8tp6/bitwarden.mobile.git
-儲存庫分支 | i18n-watchos
-翻譯檔案格式 | iOS 字串 (UTF-8)
-翻譯檔案遮罩 | src/watchOS/bitwarden/bitwarden WatchKit Extension/Localization/*.lproj/Localizable.strings
-儲存庫推送URL | git@dev.steps.tw:ru8tp6/bitwarden.mobile.git
-推送分支 | i18n-watchos
-單語的基底語言檔 | src/watchOS/bitwarden/bitwarden WatchKit Extension/Localization/en.lproj/Localizable.strings
-新翻譯的模板 |  
-語言篩選 | ^(en\|zh-Hant)$
-
+檔案格式 | iOS 字串 (UTF-8)
+檔案遮罩 | src/watchOS/bitwarden/bitwarden WatchKit Extension/Localization/*.lproj/Localizable.strings
+單語言的基底語言檔 | src/watchOS/bitwarden/bitwarden WatchKit Extension/Localization/en.lproj/Localizable.strings
+語言篩選 | ^(zh-Hant)$
 </div></b>
+
+### 建立Demo測試
+
+下載專案
+```
+git clone https://github.com/bitwarden/mobile.git
+```
+
+在Mac上安裝Visual Studio 2022與Android Studio
+```
+https://visualstudio.microsoft.com/zh-hant/vs/mac/
+https://developer.android.com/studio?hl=zh-tw
+```
+
+修改Bundle Identifier
+```
+修改 iOS.Autofill、iOS、iOS Extension、iOS Shred Extension裡面Info.plist的Bundle Identifier數值改為自己所申請的Bundle Identifier。
+```
+
+修改程式內Hard code的 Bundle Identifier
+```
+修改iOSCoreHelpers.cs檔案中下列變數設定
+AppId、AppAutofillId、AppExtensionId、AppGroupId、AccessGroup
+```
+
+編譯及Android模擬器上執行測試
+```
+在Visual Studio的 Debug Target選項選擇 Android > Debug > 目標模擬器
+```
+
+編譯及iPhone模擬器上執行測試
+```
+在Visual Studio的 Debug Target選項選擇 iOS> iPhomeSimulator > 目標模擬器
+```
